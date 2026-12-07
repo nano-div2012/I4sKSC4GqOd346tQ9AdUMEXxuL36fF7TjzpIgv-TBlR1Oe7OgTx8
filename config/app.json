@@ -1,6 +1,14 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Garena Indonesia",
+  "packageName": "com.web2apk.garenaindonesiacsm6",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
